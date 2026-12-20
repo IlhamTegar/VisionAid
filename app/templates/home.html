@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .background-image {
+      width: 100%;
+      height: 100vh;
+      object-fit: cover; /* bisa juga contain */
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <img src="{{ url_for('static', filename='assets/capewak.png') }}" class="background-image" alt="Background">
+</body>
+</html>
