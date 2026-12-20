@@ -1,2 +1,0 @@
-# VisionAid
-project kampus
