@@ -22,9 +22,10 @@ flask run --debug
 
 ## Author
 
-👤 **nakzuwu**
+👤 **nakzuwu**, **zeichi**
 
 * Github: [@nakzuwu](https://github.com/nakzuwu)
+* Github: [@ilhamtegar](https://github.com/IlhamTegar)
 
 ## Show your support
 
