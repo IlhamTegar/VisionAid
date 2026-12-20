@@ -1,0 +1,9 @@
+venv/
+.env
+__pycache__/
+*.pyc
+instance/
+config.py
+config
+firebase-adminsdk.json
+firebase-adminsdk.json
